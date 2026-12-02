@@ -61,15 +61,15 @@
   <tr>
     <td width="50%" valign="top">
       <h4>bb-made.com 作品集</h4>
-      <p>「印刷打樣」風格的單頁作品集：精選作品照「問題→做法→結果」寫，附可親手操作的 AI 產線示範與壓縮前後對照；另有桌面作業系統風格的互動版 /os。內容正本以程式碼管理，合併 PR 即上線；Docker 自架在 NAS，經 Cloudflare Tunnel 對外，CI 跑 Lint、型別檢查、Vitest 與 Lighthouse（手機效能 89、無障礙 100）。</p>
-      <p><code>Vue 3</code> <code>TypeScript</code> <code>GSAP</code> <code>Three.js</code> <code>Laravel 12</code> <code>Docker</code></p>
+      <p>「印刷打樣」風格的單頁作品集：精選作品照「問題→做法→結果」寫，附可親手操作的 AI 產線示範與壓縮前後對照；另有桌面作業系統風格的互動版 /os。內容正本以程式碼管理，合併 PR 即上線；Docker 自架在 NAS，經 Cloudflare Tunnel 對外，CI 跑 Lint、型別檢查、Vitest 與 Lighthouse（手機效能 90、無障礙 100、桌機效能 99）。</p>
+      <p><code>Vue 3</code> <code>TypeScript</code> <code>Nuxt 4</code> <code>Vitest</code> <code>Laravel 12</code> <code>Docker</code></p>
       <a href="https://bb-made.com/">網站</a> · <a href="https://github.com/BB5566/bb-portfolio">原始碼</a>
     </td>
     <td width="50%" valign="top">
       <h4>我怎麼審 AI 寫的程式</h4>
       <p>AI 說「完成了、測過了」不代表真的做了。動手前先訂紅線，寫完再過四道關：機器先擋、換一個模型審、看執行紀錄不看說法、數字上線前重量。這個作品集從 2026/10/23 起，AI 分支合併超過 50 個 PR，合併紀錄裡沒有退版。</p>
       <p><code>Claude Code</code> <code>GitHub Actions</code> <code>Vitest</code></p>
-      <a href="https://bb-made.com/projects/27">看做法</a>
+      <a href="https://bb-made.com/projects/how-i-review-ai-code">看做法</a>
     </td>
   </tr>
   <tr>
@@ -81,7 +81,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>食在輔大</h4>
-      <p>輔大心園餐廳介紹網站：店家、菜單與位置一頁看完，手機優先，已上線。</p>
+      <p>輔大心園餐廳介紹網站：餐廳資訊、推薦票數即時同步、吃什麼抽籤與百元計算機，手機優先，已上線。</p>
       <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code></p>
       <a href="https://fju.bb-made.com/">網站</a> · <a href="https://github.com/BB5566/eat-at-fju">原始碼</a>
     </td>
