@@ -81,23 +81,23 @@
     </td>
     <td width="50%" valign="top">
       <h4>食在輔大</h4>
-      <p>輔大心園餐廳介紹網站：餐廳資訊、推薦票數即時同步、吃什麼抽籤與百元計算機，手機優先，已上線。</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code></p>
+      <p>輔大心園餐廳介紹網站：四攤完整價目板篩選、推薦票數即時同步（Durable Objects）、吃什麼抽籤與百元湊餐，手機優先，已上線。</p>
+      <p><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code> <code>D1</code></p>
       <a href="https://fju.bb-made.com/">網站</a> · <a href="https://github.com/BB5566/eat-at-fju">原始碼</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>MoodCanvas 心情日曆</h4>
-      <p>輸入日記內容，系統用生成式 AI 產生符合情境的插畫與心情短語。</p>
-      <p><code>PHP (MVC)</code> <code>SQLite</code> <code>JavaScript</code> <code>Replicate · FLUX Schnell</code></p>
+      <p>AI 心情日記：輸入日記內容由 GPT-5 nano 先生成畫面描述與短語，再繪製為第一人稱拍立得，支援免註冊訪客試寫與 8 款畫風縮圖預覽。</p>
+      <p><code>PHP (MVC)</code> <code>SQLite</code> <code>Docker</code> <code>GPT-5 nano</code> <code>FLUX</code></p>
       <a href="https://bb-made.com/mood/">網站</a> · <a href="https://github.com/BB5566/MoodCanvas">原始碼</a>
     </td>
     <td width="50%" valign="top">
-      <h4>泰山投籃機（早期練習）</h4>
-      <p>以夜市投籃機為靈感的網頁小遊戲，計時、計分與投籃動畫用原生 JavaScript 完成。</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <a href="https://bb5566.github.io/basketball-game/">試玩</a> · <a href="https://github.com/BB5566/basketball-game">原始碼</a>
+      <h4>山硬地圈速簿</h4>
+      <p>山佳遙控賽車場小場的車友網站：在場打卡、約車時段、TT-02／M 車／開放組圈速排行、車庫最終齒比（FDR）計算與純前端影片計圈。</p>
+      <p><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code> <code>D1</code> <code>WebCodecs</code></p>
+      <a href="https://rc.bb-made.com/">網站</a> · <a href="https://bb-made.com/projects/rc-lapbook">介紹與功能總覽</a>
     </td>
   </tr>
 </table>
@@ -106,4 +106,4 @@
 
 <h3>聯絡 / Contact</h3>
 
-<a href="mailto:hello@bb-made.com">hello@bb-made.com</a> · <a href="https://bb-made.com/">bb-made.com</a>
+<a href="mailto:hello@bb-made.com">hello@bb-made.com</a> · <a href="https://bb-made.com/">bb-made.com</a> · <a href="https://www.linkedin.com/in/bobtsou">LinkedIn</a>
