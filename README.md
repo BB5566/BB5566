@@ -88,10 +88,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>MoodCanvas 心情日曆</h4>
-      <p>AI 心情日記：輸入日記內容由 GPT-5 nano 先生成畫面描述與短語，再繪製為第一人稱拍立得，支援免註冊訪客試寫與 8 款畫風縮圖預覽。</p>
-      <p><code>PHP (MVC)</code> <code>SQLite</code> <code>Docker</code> <code>GPT-5 nano</code> <code>FLUX</code></p>
-      <a href="https://bb-made.com/mood/">網站</a> · <a href="https://github.com/BB5566/MoodCanvas">原始碼</a>
+      <h4>MemoryGate｜多 AI 記憶防火牆</h4>
+      <p>多 AI 共用記憶防火牆與跨 AI 任務信箱（MCP／REST／SQLite），提供寫入自動分流、高敏憑證攔截與衝突審查，Docker 自架於 NAS，46 項自動測試通過。</p>
+      <p><code>TypeScript</code> <code>MCP</code> <code>REST API</code> <code>SQLite</code> <code>Docker</code></p>
+      <a href="https://bb-made.com/projects/memorygate">介紹與設計架構</a>
     </td>
     <td width="50%" valign="top">
       <h4>山硬地圈速簿</h4>
