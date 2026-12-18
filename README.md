@@ -12,7 +12,7 @@
 
 - **團隊唯一前端**：負責教育平台前端主線（Vue 3 monorepo，串 .NET 8 API），台灣與中國兩套正式站，平台服務 2,100+ 所學校。
 - **效能**：官網首頁讀取的資料約 2 MB→79 KB（本機量測）；打字測驗頁單頁少傳 2.4 MB。
-- **地端 AI 內容產線**：2026/07 起一人重建與維運，模型推論全在公司內；改圖時間 66 秒→約 9 秒（測試量測）。
+- **地端 AI 內容產線**：2026/07 起一人重建與維運，日常推論全在公司內（難題轉雲端 Claude）；給 PM 用的網頁排稿台，3 位 PM 操作 402 次、0 錯誤。
 - **怎麼用 AI 寫程式**：以 AI coding 工具（Claude Code）為主力，前端與 AI 產線的規格、架構、測試與程式審查由我主導。
 - **背景**：約 6 年電商設計與行銷，2025/10 轉前端；設計眼光和商業目標一起帶進工程。
 
@@ -21,7 +21,7 @@
 
 - **Sole frontend engineer** on an education platform (Vue 3 monorepo on a .NET 8 API), production sites in Taiwan and China, serving 2,100+ schools.
 - **Performance**: cut the data the corporate homepage fetches from about 2 MB to 79 KB (local measurement); 2.4 MB less per typing-test page.
-- **On-prem AI content pipeline**: rebuilt and run it on my own since July 2026, with all model inference inside the company; image-edit time 66 s → ~9 s (test measurement).
+- **On-prem AI content pipeline**: rebuilt and run it on my own since July 2026, with day-to-day inference in-house (hard cases go to cloud Claude); includes a web layout desk for PMs (3 PMs, 402 actions, 0 errors).
 - **How I build with AI**: AI coding tools (Claude Code) do most of the typing; I own the specs, architecture, tests and code review for the frontend and the AI pipeline.
 - **Background**: ~6 years in e-commerce design and marketing before moving to frontend in October 2025.
 
